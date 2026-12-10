@@ -1,0 +1,9 @@
+/.backups/
+/.gradle/
+/.vscode/
+/build/
+/logs/
+*.log
+/expenses.csv
+/expenses.json
+/*.xlsx
